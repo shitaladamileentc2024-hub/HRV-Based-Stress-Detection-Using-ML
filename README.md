@@ -94,7 +94,7 @@ Hongn et al., "Wearable physiological signals under acute stress and exercise co
 ![Signal Resampling](Images/Resampled%20Signal.png)
 
 ### 2. Signal Quality Check
-![Signal Quality Check](Images/Signal%20quality%20_check.png)
+![Signal Quality Check](Images/Signal%20quality%20check.png)
 
 ### 3. Confusion Matrices
 ![Confusion Matrices](Images/Confusion%20Matrix.png)
