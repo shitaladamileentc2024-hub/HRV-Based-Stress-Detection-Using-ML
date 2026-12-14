@@ -85,3 +85,16 @@ Hongn et al., "Wearable physiological signals under acute stress and exercise co
 ---
 
 **This project is developed for academic and educational purposes.**
+
+---
+
+## Project Results and Visualizations
+
+### 1. Signal Resampling
+![Signal Resampling](Images/Resampled%20Signal.png)
+
+### 2. Signal Quality Check
+![Signal Quality Check](Images/Signal%20quality%20_check.png)
+
+### 3. Confusion Matrices
+![Confusion Matrices](Images/Confusion%20Matrix.png)
