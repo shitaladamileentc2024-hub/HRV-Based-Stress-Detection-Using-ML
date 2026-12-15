@@ -98,3 +98,31 @@ Hongn et al., "Wearable physiological signals under acute stress and exercise co
 
 ### 3. Confusion Matrix
 ![Confusion Matrix](Images/Confusion%20Matrix.png)
+
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/shitaladamileentc2024-hub/HRV-Based-Stress-Detection-Using-ML.git
+```
+
+### 2. Open the Project Folder
+
+```bash
+cd HRV-Based-Stress-Detection-Using-ML
+```
+
+### 3. Install Required Libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run the Notebook
+
+Open the Jupyter Notebook or Google Colab and run the project cells.
+
+**Note:** Download the dataset separately from the source mentioned in DATASET.md.
+
